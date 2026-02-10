@@ -4,9 +4,9 @@ import { Button } from '@/components/ui/button'
 import { ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'À Propos | LUSSORIA',
+  title: 'À Propos | KREADIS',
   description:
-    'Découvrez LUSSORIA et notre engagement envers le design de mobilier italien de luxe.',
+    'Découvrez KREADIS et notre engagement envers le design de mobilier italien de luxe.',
 }
 
 export default function AboutPage() {
@@ -16,7 +16,7 @@ export default function AboutPage() {
       <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
         <img
           src="/lux-1.webp"
-          alt="LUSSORIA Atelier"
+          alt="KREADIS Atelier"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/40" />
@@ -38,7 +38,7 @@ export default function AboutPage() {
           </div>
           <div className="md:w-1/2 w-full flex items-center justify-end">
             <p className="text-lg text-muted-foreground max-w-xl text-right">
-              LUSSORIA incarne la fusion parfaite entre l'artisanat traditionnel italien et le design contemporain minimaliste.
+              KREADIS incarne la fusion parfaite entre l'artisanat traditionnel italien et le design contemporain minimaliste.
             </p>
           </div>
         </div>
@@ -46,7 +46,7 @@ export default function AboutPage() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div className="space-y-6 text-lg text-muted-foreground">
             <p>
-              LUSSORIA a été fondée avec une vision singulière : créer un mobilier 
+              KREADIS a été fondée avec une vision singulière : créer un mobilier 
               d'exception qui célèbre l'héritage de l'artisanat italien tout en 
               embrassant un design contemporain minimaliste.
             </p>
@@ -64,7 +64,7 @@ export default function AboutPage() {
           <div className="aspect-square rounded-sm overflow-hidden">
             <img
               src="/lux-2.webp"
-              alt="Artisanat LUSSORIA"
+              alt="Artisanat KREADIS"
               className="w-full h-full object-cover"
             />
           </div>

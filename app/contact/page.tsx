@@ -4,8 +4,8 @@ import { Button } from '@/components/ui/button'
 import { Textarea } from '@/components/ui/textarea'
 
 export const metadata: Metadata = {
-  title: 'Contact Us | LUSSORIA',
-  description: 'Get in touch with LUSSORIA for inquiries and bespoke services.',
+  title: 'Contact Us | KREADIS',
+  description: 'Get in touch with KREADIS for inquiries and bespoke services.',
 }
 
 export default function ContactPage() {
@@ -34,7 +34,7 @@ export default function ContactPage() {
                 Contact
               </h3>
               <p className="text-muted-foreground mb-2">+39 (0)2 1234 567</p>
-              <p className="text-muted-foreground">info@lussoria.com</p>
+              <p className="text-muted-foreground">info@kreadis.com</p>
             </div>
 
             <div>

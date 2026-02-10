@@ -5,7 +5,7 @@ import { ArrowRight } from 'lucide-react'
 import { COLLECTIONS } from '@/lib/data/products'
 
 export const metadata: Metadata = {
-  title: 'Collections | LUSSORIA',
+  title: 'Collections | KREADIS',
   description:
     'Explorez nos collections soigneusement sélectionnées de mobilier italien de luxe.',
 }
@@ -41,7 +41,7 @@ export default function CollectionsPage() {
       <section className="relative h-[50vh] flex items-center justify-center overflow-hidden">
         <img
           src="/lux-5.webp"
-          alt="Collections LUSSORIA"
+          alt="Collections KREADIS"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/40" />
@@ -181,7 +181,7 @@ export default function CollectionsPage() {
               Collaborations Exclusives
             </h2>
             <p className="text-lg text-muted-foreground mb-6">
-              LUSSORIA collabore avec des designers de renommée mondiale pour créer 
+              KREADIS collabore avec des designers de renommée mondiale pour créer 
               des pièces exclusives qui repoussent les limites du design contemporain.
             </p>
             <p className="text-lg text-muted-foreground mb-8">

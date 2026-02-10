@@ -5,7 +5,7 @@ import { ArrowRight } from 'lucide-react'
 import { MATERIALS } from '@/lib/data/products'
 
 export const metadata: Metadata = {
-  title: 'Matériaux | LUSSORIA',
+  title: 'Matériaux | KREADIS',
   description:
     'Découvrez les matériaux premium et l\'approvisionnement derrière notre mobilier.',
 }
@@ -20,7 +20,7 @@ export default function MaterialsPage() {
       <section className="relative h-[50vh] flex items-center justify-center overflow-hidden">
         <img
           src="/lux-5.webp"
-          alt="Matériaux LUSSORIA"
+          alt="Matériaux KREADIS"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/40" />

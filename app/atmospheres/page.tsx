@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button'
 import { ArrowRight, Play } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Atmosphères | LUSSORIA',
+  title: 'Atmosphères | KREADIS',
   description:
     'Inspirations de design intérieur et ambiances raffinées mettant en valeur nos collections.',
 }
@@ -76,7 +76,7 @@ export default function AtmospheresPage() {
       <section className="relative h-[70vh] flex items-center justify-center overflow-hidden">
         <img
           src="/lux-6.webp"
-          alt="Atmosphères LUSSORIA"
+          alt="Atmosphères KREADIS"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/40" />
@@ -218,7 +218,7 @@ export default function AtmospheresPage() {
           </div>
           <div className="md:w-1/2 w-full flex items-center justify-end">
             <p className="text-lg text-muted-foreground max-w-xl text-right">
-              Vivez l'expérience LUSSORIA à travers nos vidéos immersives.
+              Vivez l'expérience KREADIS à travers nos vidéos immersives.
             </p>
           </div>
         </div>

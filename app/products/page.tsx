@@ -5,7 +5,7 @@ import { ArrowRight, Filter, Grid3X3, LayoutGrid } from 'lucide-react'
 import { PRODUCTS, CATEGORIES } from '@/lib/data/products'
 
 export const metadata: Metadata = {
-  title: 'Produits | LUSSORIA',
+  title: 'Produits | KREADIS',
   description:
     'Explorez notre collection complète de mobilier italien de luxe.',
 }
@@ -27,7 +27,7 @@ export default function ProductsPage() {
       <section className="relative h-[40vh] flex items-center justify-center overflow-hidden">
         <img
           src="/lux-7.webp"
-          alt="Produits LUSSORIA"
+          alt="Produits KREADIS"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/40" />

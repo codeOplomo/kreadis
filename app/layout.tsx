@@ -21,23 +21,23 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: 'LUSSORIA | Luxury Italian Furniture',
+  title: 'KREADIS | Luxury Italian Furniture',
   description:
     'Premium Italian furniture collections featuring minimalist design, artisanal craftsmanship, and bespoke creations. Explore our curated selection of contemporary luxury pieces.',
   keywords:
     'Italian furniture, luxury designer furniture, minimalist design, bespoke furniture, artisanal craftsmanship',
-  authors: [{ name: 'LUSSORIA' }],
-  creator: 'LUSSORIA',
+  authors: [{ name: 'KREADIS' }],
+  creator: 'KREADIS',
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://lussoria.com',
-    title: 'LUSSORIA | Luxury Italian Furniture',
+    url: 'https://kreadis.com',
+    title: 'KREADIS | Luxury Italian Furniture',
     description:
       'Premium Italian furniture collections featuring minimalist design, artisanal craftsmanship, and bespoke creations.',
     images: [
       {
-        url: 'https://lussoria.com/og-image.jpg',
+        url: 'https://kreadis.com/og-image.jpg',
         width: 1200,
         height: 630,
       },

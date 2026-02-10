@@ -10,7 +10,7 @@ import { AmbianceSection } from '@/components/ambiance-section'
 import { HeroBackgroundSlider } from '@/components/hero-background-slider'
 
 export const metadata: Metadata = {
-  title: 'LUSSORIA | Luxury Italian Furniture',
+  title: 'KREADIS | Luxury Italian Furniture',
   description:
     'Premium Italian furniture collections featuring minimalist design, artisanal craftsmanship, and bespoke creations.',
 }

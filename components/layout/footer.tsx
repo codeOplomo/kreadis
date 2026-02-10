@@ -102,10 +102,10 @@ export default function Footer() {
               <div className="flex items-center gap-3">
                 <Mail size={16} className="text-muted-foreground" />
                 <a
-                  href="mailto:info@lussoria.com"
+                  href="mailto:info@kreadis.com"
                   className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                 >
-                  info@lussoria.com
+                  info@kreadis.com
                 </a>
               </div>
             </div>

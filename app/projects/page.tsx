@@ -4,7 +4,7 @@ import { Button } from '@/components/ui/button'
 import { ArrowRight, MapPin, Calendar, Building2 } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Projets | LUSSORIA',
+  title: 'Projets | KREADIS',
   description:
     'Découvrez nos projets de mobilier sur mesure et installations design.',
 }
@@ -82,7 +82,7 @@ export default function ProjectsPage() {
       <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
         <img
           src="/lux-7.webp"
-          alt="Projets LUSSORIA"
+          alt="Projets KREADIS"
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/50" />
@@ -278,7 +278,7 @@ export default function ProjectsPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <span className="h-1 w-12 bg-red-600 mb-8 inline-block" />
           <blockquote className="text-2xl md:text-3xl font-light mb-8 leading-relaxed">
-            "LUSSORIA a transformé notre vision en une réalité qui dépasse toutes 
+            "KREADIS a transformé notre vision en une réalité qui dépasse toutes 
             nos attentes. Leur attention aux détails et leur engagement envers 
             l'excellence sont incomparables."
           </blockquote>
